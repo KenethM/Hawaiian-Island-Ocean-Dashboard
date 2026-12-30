@@ -26,7 +26,7 @@
     "depth_m": 8,
     "mmm_c": 27.6,
     "description": "Largest sheltered body of water in Hawaii; home to the only barrier reef in the continental US.",
-    "sst_c": 23.6,
+    "sst_c": 23.5,
     "dhw": null,
     "hotspot": null,
     "alert": {
@@ -98,7 +98,7 @@
     "depth_m": 10,
     "mmm_c": 27.5,
     "description": "State marine life conservation district; known for spinner dolphins and pristine coral.",
-    "sst_c": 25.2,
+    "sst_c": 25.1,
     "dhw": null,
     "hotspot": null,
     "alert": {
@@ -152,7 +152,7 @@
     "depth_m": 6,
     "mmm_c": 27.3,
     "description": "Shallow fringing reef popular with beginner snorkelers; frequent Hawaiian monk seal sightings.",
-    "sst_c": 24.3,
+    "sst_c": 24.4,
     "dhw": null,
     "hotspot": null,
     "alert": {
@@ -188,7 +188,7 @@
     "depth_m": 20,
     "mmm_c": 26.5,
     "description": "Coral reefs within a National Wildlife Refuge; among the most remote reefs in the Hawaiian chain.",
-    "sst_c": 24.2,
+    "sst_c": 24.3,
     "dhw": null,
     "hotspot": null,
     "alert": {
